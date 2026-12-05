@@ -1,4 +1,4 @@
----
+---pkg update && pkg upgrade
 manufacturer: samsung
 
 ---
